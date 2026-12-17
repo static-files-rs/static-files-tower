@@ -1,10 +1,10 @@
-//! Tower service for `static-files` embedded resources.
+//! [`tower_service::Service`] implementation for [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) embedded resources, compatible with [Tower](https://docs.rs/tower/0.5/tower/).
 //!
 //! # Compatibility
 //!
 //! Incompatible `static-files` releases are supported through additive Cargo
 //! features (`static-files-02`, `static-files-03`, ...). The crate version
-//! tracks the supported `tower` major/minor line.
+//! tracks the supported [Tower](https://docs.rs/tower/0.5/tower/) major/minor line.
 
 mod compat;
 
@@ -26,7 +26,7 @@ pub use compat::{
     INDEX_HTML, METHOD_NOT_ALLOWED_BODY, NOT_FOUND_BODY,
 };
 
-/// Tower service serving embedded static resources.
+/// [Tower](https://docs.rs/tower/0.5/tower/) [`tower_service::Service`] serving embedded static resources.
 pub struct ResourceFiles<C = DefaultResourceFiles> {
     path: String,
     files: Arc<C>,

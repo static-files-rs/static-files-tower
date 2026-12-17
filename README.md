@@ -1,12 +1,12 @@
 # static-files-tower
 
-Tower `Service` integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
+[Tower](https://docs.rs/tower/0.5/tower/) [`Service`](https://docs.rs/tower/0.5/tower/trait.Service.html) integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
 
 ## Features
 
 - Embeds static resources in the executable through `static-files` and `build.rs`.
-- Implements `tower::Service<http::Request<B>>` for any request body type `B`.
-- Returns `http::Response<Full<Bytes>>` with an infallible error type, ready for Tower layers and hyper.
+- Implements [`tower::Service<http::Request<B>>`](https://docs.rs/tower/0.5/tower/trait.Service.html) for any request body type `B`.
+- Returns [`http::Response<Full<Bytes>>`](https://docs.rs/http/latest/http/response/struct.Response.html) with an infallible error type, ready for Tower layers and hyper.
 - ETag/conditional request handling, `GET`/`HEAD`, index resolution, and SPA fallback.
 - Explicit `static-files` 0.2/0.3 compatibility features.
 
@@ -15,11 +15,11 @@ Tower `Service` integration for embedding and serving [`static-files`](https://c
 ```toml
 [dependencies]
 tower = "0.5"
-static-files = "0.3.2"
+static-files = "0.3.3"
 static-files-tower = "0.5"
 
 [build-dependencies]
-static-files = "0.3.2"
+static-files = "0.3.3"
 ```
 
 Legacy `static-files` 0.2 feature selection:
@@ -84,7 +84,7 @@ curl -i -X POST http://127.0.0.1:8080/       # 405 Method Not Allowed
 
 ## Version compatibility
 
-- Crate version tracks the `tower` line (`0.5.x` for `tower` `0.5.x`).
+- Crate version tracks the [`tower`](https://docs.rs/tower/0.5/tower/) line (`0.5.x` for [`tower`](https://docs.rs/tower/0.5/tower/) `0.5.x`).
 - Default feature: `static-files-03`; optional legacy feature: `static-files-02`.
 - New incompatible `static-files` lines are additive features; changing the default or removing a line is a breaking crate version change.
 
