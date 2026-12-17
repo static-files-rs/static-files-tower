@@ -6,7 +6,7 @@ edition = "2021"
 rust-version = "1.78"
 description = "Tower service for static-files embedded resources."
 license = "Unlicense OR MIT"
-repository = "https://github.com/kilork/static-files-tower"
+repository = "https://github.com/static-files-rs/static-files-tower"
 keywords = ["tower", "http", "web", "static"]
 categories = ["web-programming::http-server"]
 

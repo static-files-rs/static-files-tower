@@ -58,7 +58,7 @@ let response = service
 
 ## Runnable example
 
-The complete hyper server example is in [`examples/demo`](https://github.com/kilork/static-files-tower/tree/main/examples/demo):
+The complete hyper server example is in [`examples/demo`](https://github.com/static-files-rs/static-files-tower/tree/main/examples/demo):
 
 ```bash
 cd examples/demo
