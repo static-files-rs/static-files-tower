@@ -1,6 +1,6 @@
 # static-files-tower
 
-[Tower](https://docs.rs/tower/0.5/tower/) [`Service`](https://docs.rs/tower/0.5/tower/trait.Service.html) integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
+[Tower](https://crates.io/crates/tower) [`Service`](https://docs.rs/tower/0.5/tower/trait.Service.html) integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
 
 ## Features
 
@@ -15,11 +15,11 @@
 ```toml
 [dependencies]
 tower = "0.5"
-static-files = "0.3.3"
+static-files = "0.3.4"
 static-files-tower = "0.5"
 
 [build-dependencies]
-static-files = "0.3.3"
+static-files = "0.3.4"
 ```
 
 Legacy `static-files` 0.2 feature selection:
@@ -84,7 +84,7 @@ curl -i -X POST http://127.0.0.1:8080/       # 405 Method Not Allowed
 
 ## Version compatibility
 
-- Crate version tracks the [`tower`](https://docs.rs/tower/0.5/tower/) line (`0.5.x` for [`tower`](https://docs.rs/tower/0.5/tower/) `0.5.x`).
+- Crate version tracks the [`tower`](https://crates.io/crates/tower) line (`0.5.x` for [`tower`](https://crates.io/crates/tower) `0.5.x`).
 - Default feature: `static-files-03`; optional legacy feature: `static-files-02`.
 - New incompatible `static-files` lines are additive features; changing the default or removing a line is a breaking crate version change.
 

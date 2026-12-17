@@ -1,4 +1,4 @@
-//! [`tower_service::Service`] implementation for [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) embedded resources, compatible with [Tower](https://docs.rs/tower/0.5/tower/).
+//! [`tower_service::Service`] implementation for [`static-files`](https://docs.rs/static-files/0.3.4/static_files/) embedded resources, compatible with [Tower](https://docs.rs/tower/0.5/tower/).
 //!
 //! # Compatibility
 //!
